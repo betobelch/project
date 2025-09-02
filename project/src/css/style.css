@@ -1,0 +1,260 @@
+*,
+::before,
+::after {
+	box-sizing: border-box;
+}
+
+/**********************************/
+/* 0. Variáveis
+/* 1. Estilos gerais
+/* 2. Navbar
+/* 3. Hero
+/* 4. Container
+/* 5. Ticker
+/* 6. Banners
+/* 7. Ad
+/* 8. Footer
+/* 9. Featured News
+/* 10. Join Our Club
+/* 11. News
+/* 12. Slider
+/* 13. Tabs
+/**********************************/
+
+/**********************************/
+/* 0. Variáveis
+/**********************************/
+
+:root {
+	--clr-bg-light: #F5F5F5;
+	--clr-bg-dark: #111111;
+	
+	--clr-text-light: #FFE5E6;
+	--clr-text-dark: #1A0000;
+	
+	--clr-main: #B50000;
+
+	--ff: "Open Sans", sans-serif;
+	--ts-heading-1: 700 4rem/1.2 var(--ff);
+	--ts-heading-2: 700 3.3rem/1.2 var(--ff);
+	--ts-heading-3: 700 2.7rem/1.2 var(--ff);
+	--ts-heading-4: 700 2.3rem/1.2 var(--ff);
+	--ts-heading-5: 700 1.9rem/1.2 var(--ff);
+	
+	--ts-caption: 600 1.6rem/1.2 var(--ff);
+	--ts-normal: 400 1.6rem/1.2 var(--ff);
+	--ts-semibold: 600 1.4rem/1.2 var(--ff);
+
+	--transition: all 0.3s linear;
+	--center-block: calc(((100% - 117rem + 3.2rem) / 2));
+}
+
+/**********************************/
+/* 1. Estilos gerais
+/**********************************/
+/* Reset extra */
+html {
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body {
+  font-family: 'Open Sans', Arial, sans-serif;
+  background: #f5f6fa;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background: #c0392b;
+  color: #fff;
+  padding: 2rem 0 1rem 0;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #f1c40f;
+}
+
+/* Main content */
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.article {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  margin-bottom: 2rem;
+  padding: 2rem;
+  transition: box-shadow 0.2s;
+}
+
+.article:hover {
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+}
+
+.article h2 {
+  font-size: 1.7rem;
+  color: #c0392b;
+  margin-bottom: 0.5rem;
+}
+
+.article p {
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.article .meta {
+  font-size: 0.95rem;
+  color: #888;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+  font-size: 1rem;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.7rem;
+  }
+  main {
+    padding: 0 0.5rem;
+  }
+  .article {
+    padding: 1rem;
+  }
+}
+
+/* Ícones Font Awesome */
+.fa {
+  margin-right: 0.5rem;
+  color: #c0392b;
+}
+
+/* Botão padrão */
+.button {
+  display: inline-block;
+  background: #c0392b;
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #e74c3c;
+}
+
+/* Carrossel Splide */
+.splide__slide img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+
+/**********************************/
+/* 2. Navbar
+/**********************************/
+
+
+
+/**********************************/
+/* 3. Hero
+/**********************************/
+
+
+
+/**********************************/
+/* 4. Ticker
+/**********************************/
+
+
+
+/**********************************/
+/* 5. Banners
+/**********************************/
+
+
+
+/**********************************/
+/* 6. Ad
+/**********************************/
+
+
+
+/**********************************/
+/* 7. Footer
+/**********************************/
+
+
+
+/**********************************/
+/* 8. Featured News
+/**********************************/
+
+
+
+/**********************************/
+/* 9. Join Our Club
+/**********************************/
+
+
+
+/**********************************/
+/* 10. News
+/**********************************/
+
+
+
+/**********************************/
+/* 11. Slider
+/**********************************/
+
+
+
+/**********************************/
+/* 12. Tabs
+/**********************************/
